@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FocusFlow — a gentler daily planner</title>
+<meta name="description" content="A calm daily planner designed with ADHD needs in mind: brain-dump capture, tiny steps, energy check-ins, and a soft focus timer. Runs entirely in your browser.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <h1>FocusFlow</h1>
+  <p class="tagline">Dump it out of your head. Pick one small thing. That is the whole system.</p>
+</header>
+
+<main>
+  <!-- Brain dump -->
+  <section class="panel" aria-labelledby="capture-heading">
+    <h2 id="capture-heading">Brain dump</h2>
+    <p class="hint">Get it out of your head first. Sorting comes later — or not today, that is fine too.</p>
+    <form id="capture-form">
+      <label class="visually-hidden" for="capture-input">Add a task to your inbox</label>
+      <input id="capture-input" type="text" autocomplete="off"
+             placeholder="e.g. email Dana and book the dentist">
+      <button type="submit" class="primary">Add to inbox</button>
+    </form>
+    <div id="inbox" aria-live="polite"></div>
+  </section>
+
+  <!-- Energy check-in -->
+  <section class="panel" aria-labelledby="energy-heading">
+    <h2 id="energy-heading">How is your energy?</h2>
+    <p class="hint">Match the task to the energy you have, not the energy you wish you had.</p>
+    <div class="energy-options" role="group" aria-label="Energy level">
+      <button type="button" data-energy="low">Low</button>
+      <button type="button" data-energy="medium">Medium</button>
+      <button type="button" data-energy="high">High</button>
+    </div>
+    <label class="note-label" for="energy-note">Note (optional)</label>
+    <input id="energy-note" type="text" autocomplete="off" placeholder="Slept badly, head is foggy…">
+    <div id="energy-suggestion" aria-live="polite"></div>
+  </section>
+
+  <!-- Board -->
+  <section aria-labelledby="board-heading">
+    <h2 id="board-heading" class="visually-hidden">Now, Next, Later board</h2>
+    <div class="board">
+      <div class="column" data-column="now">
+        <h3>Now <span class="column-hint">one thing</span></h3>
+        <div class="cards" data-drop="now"></div>
+      </div>
+      <div class="column" data-column="next">
+        <h3>Next <span class="column-hint">queued up</span></h3>
+        <div class="cards" data-drop="next"></div>
+      </div>
+      <div class="column" data-column="later">
+        <h3>Later <span class="column-hint">not today, still safe</span></h3>
+        <div class="cards" data-drop="later"></div>
+      </div>
+    </div>
+    <p class="hint">Drag cards between columns, use the move buttons on a card, or focus a card and press
+      <kbd>Alt</kbd> + <kbd>←</kbd> / <kbd>→</kbd>. Press <kbd>/</kbd> anywhere to jump back to the brain dump.</p>
+  </section>
+
+  <!-- Timer -->
+  <section class="panel" aria-labelledby="timer-heading">
+    <h2 id="timer-heading">Focus timer</h2>
+    <p class="hint">A quiet companion, like working next to someone. No alarm at the end — the timer
+      simply softens and lets you decide what is next. Pausing is always allowed.</p>
+    <div class="timer-presets" role="group" aria-label="Timer length">
+      <button type="button" data-minutes="10">10 min</button>
+      <button type="button" data-minutes="15">15 min</button>
+      <button type="button" data-minutes="25">25 min</button>
+    </div>
+    <label class="note-label" for="timer-task">What are you sitting with?</label>
+    <input id="timer-task" type="text" autocomplete="off" placeholder="One thing, in your own words">
+    <div class="timer-face" id="timer-face">
+      <div class="timer-time" id="timer-time" role="timer" aria-label="Time remaining">15:00</div>
+      <div class="timer-bar" aria-hidden="true"><div class="timer-fill" id="timer-fill"></div></div>
+      <p class="timer-prompt" id="timer-prompt" aria-live="polite"></p>
+    </div>
+    <div class="timer-controls">
+      <button type="button" id="timer-start" class="primary">Start</button>
+      <button type="button" id="timer-pause">Pause</button>
+      <button type="button" id="timer-end">End session</button>
+      <button type="button" id="timer-reset">Reset</button>
+    </div>
+    <div id="session-log"></div>
+  </section>
+
+  <!-- Wins -->
+  <section class="panel" aria-labelledby="wins-heading">
+    <h2 id="wins-heading">Done today</h2>
+    <p class="hint">Proof it happened. No streaks here — a quiet day breaks nothing.</p>
+    <div id="wins" aria-live="polite"></div>
+  </section>
+
+  <!-- Data -->
+  <section class="panel" aria-labelledby="data-heading">
+    <h2 id="data-heading">Your data</h2>
+    <p class="hint">Everything stays in this browser (localStorage). Nothing is sent anywhere.
+      Export a copy whenever you like.</p>
+    <div class="data-controls">
+      <button type="button" id="export-btn">Export JSON</button>
+      <label class="button-like" for="import-file">Import JSON</label>
+      <input id="import-file" type="file" accept="application/json,.json" class="visually-hidden">
+      <button type="button" id="sample-btn">Load sample day</button>
+      <button type="button" id="clear-sample-btn">Remove sample data</button>
+      <button type="button" id="reset-btn" class="danger">Clear everything</button>
+    </div>
+    <p class="hint" id="data-status" aria-live="polite"></p>
+  </section>
+</main>
+
+<footer>
+  <p>FocusFlow is a productivity aid designed with ADHD needs in mind. It is not a medical
+     tool and does not diagnose or treat anything. If planning your day is consistently
+     overwhelming, talking to a clinician can help in ways an app cannot.</p>
+  <p>Keyboard: <kbd>/</kbd> brain dump · <kbd>Alt</kbd>+<kbd>←</kbd>/<kbd>→</kbd> move focused card ·
+     <kbd>Tab</kbd> through everything, in order.</p>
+</footer>
+
+<script src="src/splitter.js"></script>
+<script src="src/energy.js"></script>
+<script src="src/board.js"></script>
+<script src="src/timer.js"></script>
+<script src="src/storage.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>

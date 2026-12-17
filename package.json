@@ -1,0 +1,11 @@
+{
+  "description": "A calm daily planner designed with ADHD needs in mind: brain-dump capture, tiny steps, energy check-ins, and a soft focus timer. No build step, no dependencies.",
+  "license": "MIT",
+  "name": "focus-flow",
+  "private": true,
+  "scripts": {
+    "check": "node --check src/splitter.js && node --check src/energy.js && node --check src/board.js && node --check src/timer.js && node --check src/storage.js && node --check src/app.js",
+    "test": "node --test"
+  },
+  "version": "1.0.0"
+}

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<rect width="1200" height="780" fill="#f4f1ea"/>
+<text x="48" y="62" font-size="38" font-weight="700" fill="#33383b">FocusFlow</text>
+<text x="48" y="92" font-size="17" fill="#6d7478">Dump it out of your head. Pick one small thing. That is the whole system.</text>
+<rect x="918" y="34" width="234" height="34" rx="17" fill="#e3ebe4"/>
+<text x="1035" y="56" font-size="14" text-anchor="middle" fill="#5b7a6a">App preview · sample data</text>
+<rect x="48" y="124" width="352" height="330" rx="14" fill="#e3ebe4" stroke="#ddd6c8"/>
+<text x="68" y="162" font-size="19" font-weight="700" fill="#33383b">Now <tspan font-size="14" font-weight="400" fill="#6d7478">one thing</tspan></text>
+<rect x="64" y="180" width="320" height="182" rx="12" fill="#ffffff" stroke="#ddd6c8"/>
+<text x="80" y="210" font-size="16" font-weight="600" fill="#33383b">Email Dana about Thursday</text>
+<text x="80" y="232" font-size="13" fill="#6d7478">sample · about 13 min · 1 of 4 steps done</text>
+<rect x="80" y="249" width="15" height="15" rx="4" fill="#5b7a6a" stroke="#5b7a6a"/>
+<text x="83" y="262" font-size="12" fill="#ffffff">✓</text>
+<text x="104" y="262" font-size="14" fill="#6d7478" text-decoration="line-through">Open mail, find the thread</text>
+<text x="346" y="262" font-size="12" fill="#6d7478">2m</text>
+<rect x="80" y="275" width="15" height="15" rx="4" fill="#ffffff" stroke="#5b7a6a"/>
+<text x="104" y="288" font-size="14" fill="#33383b">Write just the first line</text>
+<text x="346" y="288" font-size="12" fill="#6d7478">3m</text>
+<rect x="80" y="301" width="15" height="15" rx="4" fill="#ffffff" stroke="#5b7a6a"/>
+<text x="104" y="314" font-size="14" fill="#33383b">Add the details in short lines</text>
+<text x="346" y="314" font-size="12" fill="#6d7478">5m</text>
+<rect x="80" y="327" width="15" height="15" rx="4" fill="#ffffff" stroke="#5b7a6a"/>
+<text x="104" y="340" font-size="14" fill="#33383b">Read it once, then send</text>
+<text x="346" y="340" font-size="12" fill="#6d7478">3m</text>
+<rect x="424" y="124" width="352" height="330" rx="14" fill="#fbf9f4" stroke="#ddd6c8"/>
+<text x="444" y="162" font-size="19" font-weight="700" fill="#33383b">Next <tspan font-size="14" font-weight="400" fill="#6d7478">queued up</tspan></text>
+<rect x="440" y="180" width="320" height="78" rx="12" fill="#ffffff" stroke="#ddd6c8"/>
+<text x="456" y="210" font-size="16" font-weight="600" fill="#33383b">Tidy the desk — one surface only</text>
+<text x="456" y="232" font-size="13" fill="#6d7478">sample · about 16 min</text>
+<rect x="440" y="272" width="320" height="78" rx="12" fill="#ffffff" stroke="#ddd6c8"/>
+<text x="456" y="302" font-size="16" font-weight="600" fill="#33383b">Read one section of the article</text>
+<text x="456" y="324" font-size="13" fill="#6d7478">sample · about 20 min</text>
+<rect x="800" y="124" width="352" height="330" rx="14" fill="#fbf9f4" stroke="#ddd6c8"/>
+<text x="820" y="162" font-size="19" font-weight="700" fill="#33383b">Later <tspan font-size="14" font-weight="400" fill="#6d7478">not today, still safe</tspan></text>
+<rect x="816" y="180" width="320" height="78" rx="12" fill="#ffffff" stroke="#ddd6c8"/>
+<text x="832" y="210" font-size="16" font-weight="600" fill="#33383b">Plan the weekend trip</text>
+<text x="832" y="232" font-size="13" fill="#6d7478">sample · about 45 min</text>
+<rect x="48" y="486" width="720" height="246" rx="14" fill="#fbf9f4" stroke="#ddd6c8"/>
+<text x="72" y="528" font-size="20" font-weight="700" fill="#33383b">Focus timer</text>
+<text x="72" y="554" font-size="14" fill="#6d7478">A quiet companion. No alarm at the end — pausing is always allowed.</text>
+<rect x="72" y="572" width="92" height="38" rx="10" fill="#ffffff" stroke="#ddd6c8"/>
+<text x="118" y="596" font-size="15" text-anchor="middle" fill="#33383b">10 min</text>
+<rect x="176" y="572" width="92" height="38" rx="10" fill="#5b7a6a" stroke="#ddd6c8"/>
+<text x="222" y="596" font-size="15" text-anchor="middle" fill="#ffffff">15 min</text>
+<rect x="280" y="572" width="92" height="38" rx="10" fill="#ffffff" stroke="#ddd6c8"/>
+<text x="326" y="596" font-size="15" text-anchor="middle" fill="#33383b">25 min</text>
+<text x="560" y="624" font-size="56" text-anchor="middle" fill="#33383b">11:24</text>
+<rect x="430" y="644" width="260" height="10" rx="5" fill="#e3ebe4"/>
+<rect x="430" y="644" width="62" height="10" rx="5" fill="#5b7a6a"/>
+<text x="560" y="682" font-size="14" text-anchor="middle" fill="#6d7478">Still on the one thing? Gently come back.</text>
+<rect x="72" y="636" width="104" height="40" rx="10" fill="#5b7a6a"/>
+<text x="124" y="662" font-size="15" text-anchor="middle" fill="#ffffff">Running…</text>
+<rect x="188" y="636" width="80" height="40" rx="10" fill="#ffffff" stroke="#ddd6c8"/>
+<text x="228" y="662" font-size="15" text-anchor="middle" fill="#33383b">Pause</text>
+<rect x="792" y="486" width="360" height="246" rx="14" fill="#fbf9f4" stroke="#ddd6c8"/>
+<text x="816" y="528" font-size="20" font-weight="700" fill="#33383b">How is your energy?</text>
+<rect x="816" y="546" width="96" height="38" rx="10" fill="#ffffff" stroke="#ddd6c8"/>
+<text x="864" y="570" font-size="15" text-anchor="middle" fill="#33383b">Low</text>
+<rect x="924" y="546" width="96" height="38" rx="10" fill="#5b7a6a" stroke="#ddd6c8"/>
+<text x="972" y="570" font-size="15" text-anchor="middle" fill="#ffffff">Medium</text>
+<rect x="1032" y="546" width="96" height="38" rx="10" fill="#ffffff" stroke="#ddd6c8"/>
+<text x="1080" y="570" font-size="15" text-anchor="middle" fill="#33383b">High</text>
+<rect x="816" y="600" width="312" height="58" rx="10" fill="#e3ebe4"/>
+<text x="832" y="624" font-size="14" fill="#33383b">Steady energy: a small task with</text>
+<text x="832" y="644" font-size="14" fill="#33383b">a clear end fits well here.</text>
+<text x="816" y="692" font-size="16" font-weight="700" fill="#33383b">Done today</text>
+<text x="816" y="716" font-size="14" fill="#33383b">✓ Water the plants (sample)</text>
+</svg>
